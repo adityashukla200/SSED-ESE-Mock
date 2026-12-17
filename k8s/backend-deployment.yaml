@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: YOUR_DOCKERHUB_USERNAME/backend:latest
+          image: adityashukla139/backend:latest
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000
